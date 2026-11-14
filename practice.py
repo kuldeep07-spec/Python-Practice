@@ -3,10 +3,10 @@ class Project:
         self.name = name
         self.description = description
         self.status = status
-# For users — clean readable output
+    # For users — clean readable output
     def __str__(self):
         return f"Project Name: {self.name} | Status: {self.status}"
-# For developers — detailed debug output   
+    # For developers — detailed debug output   
     def __repr__(self):
         return f"Project(name={self.name!r}, description={self.description!r}, status={self.status!r})"
     
